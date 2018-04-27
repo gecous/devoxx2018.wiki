@@ -18,8 +18,10 @@ OpenID Connect 1.0 est un regroupement des technologies Oauth2, IDToken, JWT, JW
 
 OAuth 2.0 est un standard permettant la gestion de l’autorisation de l’accès aux données. Son principe est de permettre à une application tierce d’appeler une API en son nom sans lui présenter son couple de login et mot de passe. 
 Pour que cela fonctionne, il est nécessaire dans un premier temps de créer un compte sur l’API. Lors de la première tentative d’accès via l’application tiers, l’utilisation est redirigé vers l’API qui propose alors à l’utilisateur de se connecter et de générer un Token pour la connexion. Il est ensuite nécessaire de configurer l’application tiers avec ce Token pour que la liaison soit faite.
+
 Cependant, Oauth2 n’est pas un SSO et ne permet pas de gérer les identités. Pour chaque appel à une API on doit implémenter des actions qui sorte du standard et s’adapter à l’API. De même, il n’y a pas de manière centralisé dans le protocole pour la déconnexion générale. Se déconnecter de l’application client ne déconnecte pas de l’application API.
-JWK :
+
+### JWK
 Json encodé en base 64. Permet de manière standard d’encoder des données signées par un tiers.
 Attention, les données son accessible à tout le monde. Il permet uniquement de vérifier l’authenticité du message. Le fournisseur doit être certifié.
 IDToken : Fournit des noms d’attributs normalisés dans JWK. Permet de développer un seul mécanisme normalisé et compatible.
