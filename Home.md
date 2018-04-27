@@ -1,18 +1,21 @@
 Welcome to the devoxx2018 wiki!
 
-# Retour d'expérience DEVOXX
-
-## Conférence Keycloak
+# Retour d'expérience DEVOXX - Conférence sur Keycloak
 
 Description Devoxx : https://cfp.devoxx.fr/2018/talk/RIT-5836/Maitriser_sa_gestion_de_l'identite_avec_Keycloak
 
-Quelques Tips vue lors de la conférences 
+## Notes
 
-OpenID connect 1.0 
+### OpenID connect 1.0
+
 OpenId connect 1.0 est une évolution d’OpenId 2.0 qui est développé par la fondation OpenID Fundation et dont le moteur OpenID Connect Core a été créé en Novembre 2014. 
+
 Ce protocole est très populaire dans le domaine des mobiles, des microservices, etc…
+
 OpenID Connect 1.0 est un regroupement des technologies Oauth2, IDToken, JWT, JWK, Discovery, Front/Back logot, refreshToken, SSO.
-OAuth 2.0
+
+### OAuth 2.0
+
 OAuth 2.0 est un standard permettant la gestion de l’autorisation de l’accès aux données. Son principe est de permettre à une application tierce d’appeler une API en son nom sans lui présenter son couple de login et mot de passe. 
 Pour que cela fonctionne, il est nécessaire dans un premier temps de créer un compte sur l’API. Lors de la première tentative d’accès via l’application tiers, l’utilisation est redirigé vers l’API qui propose alors à l’utilisateur de se connecter et de générer un Token pour la connexion. Il est ensuite nécessaire de configurer l’application tiers avec ce Token pour que la liaison soit faite.
 Cependant, Oauth2 n’est pas un SSO et ne permet pas de gérer les identités. Pour chaque appel à une API on doit implémenter des actions qui sorte du standard et s’adapter à l’API. De même, il n’y a pas de manière centralisé dans le protocole pour la déconnexion générale. Se déconnecter de l’application client ne déconnecte pas de l’application API.
