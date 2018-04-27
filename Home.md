@@ -1,5 +1,3 @@
-Welcome to the devoxx2018 wiki!
-
 # Retour d'expérience DEVOXX - Conférence sur Keycloak
 
 Description Devoxx : https://cfp.devoxx.fr/2018/talk/RIT-5836/Maitriser_sa_gestion_de_l'identite_avec_Keycloak
